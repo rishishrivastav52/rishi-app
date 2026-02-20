@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import React, { useState } from 'react';
 import { Train, Calendar, User, Search, CreditCard, Ticket, X, CheckCircle, MapPin, Clock, Lock, Eye, EyeOff } from 'lucide-react';
 
 // --- MOCK DATA ---
