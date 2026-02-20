@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { Train, Calendar, User, Search, CreditCard, Ticket, X, CheckCircle, MapPin, Clock, Lock, Eye, EyeOff } from 'lucide-react';
+import { Train, Calendar, User, Search, CreditCard, Ticket, CheckCircle, MapPin, Clock, Lock, Eye, EyeOff } from 'lucide-react';
 
 // --- MOCK DATA ---
 const STATIONS = [
